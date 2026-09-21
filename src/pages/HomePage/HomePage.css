@@ -1,0 +1,273 @@
+body, html {
+    height: 100%;
+    width: 100%;
+
+    margin-top: 100px;
+}
+
+
+
+.home-page-hero {
+    display: flex;
+    height: fit-content;
+    margin: 0 40px;
+    background-color: #090909;
+
+}
+
+.home-page-hero-left{
+    position: relative;
+    z-index: 3;
+    flex: 1;
+    margin: 0 40px;
+}
+.home-page-hero-eyebrow{
+    font-family: "Roboto Mono", monospace;
+    font-size: 14px;
+    font-weight: 200;
+    color: #F53814;
+    margin-bottom: 20px;
+
+}
+
+.hero-title{
+    font-family: Inter, sans-serif;
+    font-size: 57px;
+    font-weight: bolder;
+    color: white;
+    margin-bottom: 40px;
+}
+
+.hero-introduction{
+    font-family: "Roboto Mono", monospace;
+    font-size: 16px;
+    font-weight: 200;
+    color: #DBDBD6;
+    margin-bottom: 40px;
+    line-height: 1.2;
+}
+
+.home-page-hero-button-container{
+    display: flex;
+    flex-direction: row;
+    gap:20px;
+    margin-bottom: 20px;
+}
+
+.home-page-hero-button-left{
+    background-color: #FFFFFF;
+    font-family: "Roboto Mono", monospace;
+    font-size: 12px;
+    font-weight: 400;
+    color: #000000;
+    padding: 20px 70px 20px 50px;
+    border: rgb(255, 255, 255, 0.5) solid 1px;
+}
+.home-page-hero-button-right{
+    background-color: #000000;
+    font-family: "Roboto Mono", monospace;
+    font-size: 12px;
+    font-weight: 400;
+    color: #FFFFFF;
+    padding: 20px 60px;
+    border: rgb(255, 255, 255, 0.5) solid 1px;
+}
+
+.membership-note{
+    font-family: "Roboto Mono", monospace;
+    font-size: 10px;
+    font-weight: 200;
+    color: #8C8C8A;
+
+}
+
+.home-page-hero-right{
+    flex: 1;
+    margin: 0 40px;
+}
+.home-page-hero-right video {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+
+.club-process-section{
+    height: fit-content;
+    margin: 0 40px;
+}
+
+.club-process-eyebrow{
+    font-family: "Roboto Mono", monospace;
+    font-size: 14px;
+    font-weight: 200;
+    color: #F53814;
+    margin: 0 0 20px 40px;
+
+}
+
+.club-process-title{
+    font-family: Inter, sans-serif;
+    font-size: 31px;
+    font-weight: bolder;
+    color: white;
+    margin: 0 0 20px 40px;
+}
+
+.club-process-subtitle{
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    font-weight: 200;
+    color: #999996;
+    margin: 0 0 20px 40px;
+    line-height: 1.2;
+}
+
+.club-process-steps{
+    position: relative;
+    z-index: 3;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 0 40px 20px 40px;
+    gap: 20px;
+}
+
+.club-process-step{
+    padding: 0 20px 0 20px;
+    background-color: #090909;
+    border: 1px solid rgb(255, 255, 255, 0.25);
+
+
+}
+
+.club-process-step-number{
+    font-family: Inter, sans-serif;
+    font-size: 36px;
+    font-weight: bolder;
+    color: #F53814;
+    margin-bottom: 20px;
+
+
+}
+
+.club-process-step-title{
+    font-family: "Roboto Mono", monospace;
+    font-size: 15px;
+    font-weight: normal;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+
+}
+
+.club-process-step-description {
+    font-family: "Roboto Mono", monospace;
+    font-size: 12px;
+    font-weight: lighter;
+    color: #ABABA6;
+    margin-bottom: 20px;
+}
+
+.membership-conversion-panel {
+    display: flex;
+    align-items: flex-start;
+
+    background-color: #DBE8EB;
+    margin: 0 40px 20px 40px;
+    padding: 40px;
+}
+
+.membership-index {
+    margin: 0;
+
+    font-family: Inter, sans-serif;
+    font-size: 94px;
+    font-weight: bolder;
+    color: #BDCFD1;
+}
+
+.membership-conversion-headline-container {
+    display: flex;
+    flex-direction: column;
+
+    margin-left: 50px;
+}
+
+.membership-headline {
+    margin-top: 0;
+
+    font-family: Inter, sans-serif;
+    font-size: 36px;
+    font-weight: 500;
+    color: #090909;
+}
+
+.membership-description {
+    font-family: "Roboto Mono", monospace;
+    font-size: 14px;
+    font-weight: lighter;
+    color: #6B6B69;
+}
+
+.membership-conversion-usp-container {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    margin-left: auto;
+}
+
+.membership-usp {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 40px;
+    margin: 0 0 40px 0;
+    padding: 0;
+}
+
+.membership-usp li {
+    display: flex;
+    align-items: center;
+    font-family: "Roboto Mono", monospace;
+    font-size: 14px;
+    font-weight: lighter;
+    color: #090909;
+
+    list-style: none;
+}
+
+.membership-usp-square {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background-color: #090909;
+    margin-right: 12px;
+}
+
+.button-member{
+    display: flex;
+    justify-content: center;
+    background-color: #000000;
+    font-family: "Roboto Mono", monospace;
+    font-size: 12px;
+    font-weight: 400;
+    color: white;
+    padding: 20px 70px 20px 50px;
+    border: rgb(255, 255, 255, 0.5) solid 1px;
+}
+
+.membership-conversion-usp-container p{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Roboto Mono", monospace;
+    font-size: 12px;
+    font-weight: 300;
+    color: #6B6B69;
+
+}

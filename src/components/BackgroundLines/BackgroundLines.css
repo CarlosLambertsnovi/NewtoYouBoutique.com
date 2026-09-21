@@ -1,0 +1,138 @@
+
+.background-lines {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.background-line {
+    position: absolute;
+    display: block;
+
+    height: 1px;
+
+    transform-origin: left center;
+}
+
+
+
+
+.background-line-one {
+    top: 24%;
+    left: -8%;
+
+    width: 120%;
+
+    background-color: rgba(88, 38, 43, 0.7);
+
+    transform: rotate(-18deg);
+}
+
+
+
+
+.background-line-two {
+    top: 12%;
+    left: -4%;
+
+    width: 115%;
+
+    height: 2px;
+
+    background-color: #DFFF00;
+
+    transform: rotate(7deg);
+}
+
+
+
+
+.background-line-three {
+    top: 29%;
+    left: -5%;
+
+    width: 115%;
+
+    background-color: #FF2E88;
+
+    transform: rotate(10deg);
+}
+
+
+
+
+.background-line-four {
+    top: 48%;
+    left: -5%;
+
+    width: 115%;
+
+    height: 2px;
+
+    background-color: #FF4D00;
+
+    transform: rotate(11deg);
+}
+
+
+
+
+.background-line-five {
+    top: 53%;
+    left: -5%;
+
+    width: 115%;
+
+    background-color: rgba(88, 38, 43, 0.45);
+
+    transform: rotate(-10deg);
+}
+
+
+
+
+.background-line-six {
+    top: 68%;
+    left: -10%;
+
+    width: 125%;
+
+    background-color: rgba(14, 14, 14, 0.16);
+
+    transform: rotate(-5deg);
+}
+
+
+
+.background-line-seven {
+    top: 72%;
+    left: -5%;
+
+    width: 120%;
+
+    background-color: #2F6BFF;
+
+    transform: rotate(8deg);
+}
+
+
+
+
+.background-line-one,
+.background-line-five {
+    opacity: 0.7;
+}
+
+.background-line-six {
+    opacity: 0.35;
+}
+
+.background-line-two,
+.background-line-three,
+.background-line-four,
+.background-line-seven {
+    opacity: 0.95;
+}

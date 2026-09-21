@@ -1,0 +1,108 @@
+* {
+    box-sizing: border-box;
+}
+
+body,
+html {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.account-customer-section {
+    position: relative;
+    z-index: 3;
+
+    width: 100%;
+    margin-top: 20px;
+}
+
+.account-customer-address-container {
+    display: flex;
+    flex-direction: row;
+
+    width: 100%;
+}
+
+.account-customer-address {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    padding: 20px;
+}
+
+
+.account-customer-address:first-child {
+    background-color: #0E0E0E;
+}
+
+.account-customer-address:first-child .account-customer-address-subtitle {
+    color: #F5591F;
+}
+
+.account-customer-address:first-child .account-customer-address-name,
+.account-customer-address:first-child .account-customer-address-street,
+.account-customer-address:first-child .account-customer-address-house-number,
+.account-customer-address:first-child .account-customer-address-postal-code,
+.account-customer-address:first-child .account-customer-address-city,
+.account-customer-address:first-child .account-customer-address-country {
+    color: #FFFFFF;
+}
+
+.account-customer-address:last-child {
+    background-color: #FFFFFF;
+}
+
+.account-customer-address:last-child .account-customer-address-subtitle {
+    color: #737370;
+}
+
+.account-customer-address:last-child .account-customer-address-name,
+.account-customer-address:last-child .account-customer-address-street,
+.account-customer-address:last-child .account-customer-address-house-number,
+.account-customer-address:last-child .account-customer-address-postal-code,
+.account-customer-address:last-child .account-customer-address-city,
+.account-customer-address:last-child .account-customer-address-country {
+    color: #0E0E0E;
+}
+
+.account-customer-address-subtitle {
+    font-family: "Roboto Mono", monospace;
+    font-size: 14px;
+    font-weight: lighter;
+}
+
+.account-customer-address-name {
+    margin: 20px 0;
+
+    font-family: Inter, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.account-customer-address-street,
+.account-customer-address-house-number,
+.account-customer-address-postal-code,
+.account-customer-address-city,
+.account-customer-address-country {
+    margin: 0;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 15px;
+    font-weight: normal;
+}
+
+.account-customer-address-row {
+    display: flex;
+    flex-direction: row;
+
+    gap: 20px;
+}
+
+.account-customer-form-container {
+    display: flex;
+    flex-direction: row;
+
+    gap: 40px;
+}
