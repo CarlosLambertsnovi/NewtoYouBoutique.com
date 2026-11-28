@@ -1,0 +1,90 @@
+.product-filters {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+    background-color: #090909;
+    color: #fff;
+}
+
+.product-filters-button {
+    width: 100%;
+    min-height: 46px;
+    margin: 0;
+    padding: 12px 14px;
+    border: 1px solid #525252;
+    background-color: transparent;
+    color: inherit;
+    font-family: Inter, sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.09em;
+    text-align: left;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.product-filters-button:hover {
+    border-color: #a3a3a0;
+    background-color: #191919;
+}
+
+.product-filters-button:focus-visible,
+.product-filters-option input[type="checkbox"]:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
+.product-filters-options {
+    box-sizing: border-box;
+    max-height: 240px;
+    overflow-y: auto;
+    margin: 0;
+    padding: 4px 0;
+    border: 1px solid #525252;
+    border-top: 0;
+    background-color: #111;
+    list-style: none;
+}
+
+.product-filters-options li + li {
+    border-top: 1px solid #292929;
+}
+
+.product-filters-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-sizing: border-box;
+    min-height: 44px;
+    padding: 10px 14px;
+    color: #d6d6d1;
+    font-family: "Roboto Mono", monospace;
+    font-size: 13px;
+    line-height: 1.4;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.product-filters-option:hover,
+.product-filters-option:focus-within,
+.product-filters-option:has(input:checked) {
+    background-color: #222;
+    color: #fff;
+}
+
+.product-filters-option input[type="checkbox"] {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    color-scheme: dark;
+    accent-color: #fff;
+    cursor: pointer;
+}
