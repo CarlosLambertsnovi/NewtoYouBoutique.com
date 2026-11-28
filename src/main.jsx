@@ -3,9 +3,9 @@ import { createRoot } from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
 
 import "./index.css";
-import "./Styles/Forms.css";
-import "./Styles/Utilities.css";
-import "./Styles/AccountCustomerUtilities.css";
+import "./styles/forms.css";
+import "./styles/utilities.css";
+import "./styles/accountCustomerUtilities.css";
 import App from "./App.jsx";
 
 createRoot(document.getElementById("root")).render(

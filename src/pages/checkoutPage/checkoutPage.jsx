@@ -4,8 +4,8 @@ import { useForm } from "react-hook-form";
 import { Navigate, useLocation, useNavigate } from "react-router-dom";
 
 import CheckOutProgressDivider from "../../components/checkOutProgressDivider/checkOutProgressDivider.jsx";
-import { useCart } from "../../cartContext.jsx";
-import { UserContext } from "../../userContext.jsx";
+import { useCart } from "../../context/cartContext.jsx";
+import { UserContext } from "../../context/userContext.jsx";
 
 import { getCustomerByUserId } from "../../connections/noviCustomers.js";
 import { createAddresses } from "../../connections/noviAddresses.js";

@@ -1,6 +1,6 @@
 import "./shoppingBagPage.css";
 import CheckOutProgressDivider from "../../components/checkOutProgressDivider/checkOutProgressDivider.jsx";
-import { useCart } from "../../cartContext.jsx";
+import { useCart } from "../../context/cartContext.jsx";
 import { Link } from "react-router-dom";
 
 const priceFormatter = new Intl.NumberFormat("nl-NL", {

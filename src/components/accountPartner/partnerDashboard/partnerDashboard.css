@@ -1,0 +1,437 @@
+
+
+
+.partner-dashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    width: 100%;
+    min-height: 100vh;
+    background-color: #F4F4F1;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+
+
+.partner-dashboard-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.partner-dashboard-header-column {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.partner-dashboard-header .account-subtitle,
+.partner-dashboard-header .account-description {
+    margin: 0;
+}
+
+.partner-dashboard-sync-button {
+    background-color: #090909;
+    color: #FFFFFF;
+    font-family: "Roboto Mono", monospace;
+    font-size: 12px;
+    font-weight: 400;
+    text-transform: uppercase;
+
+    min-width: 200px;
+    padding: 15px 30px;
+    border: none;
+    cursor: pointer;
+}
+
+.partner-dashboard-sync-button:hover {
+    background-color: #F53814;
+}
+
+
+
+
+.partner-dashboard-statistics {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+.partner-dashboard-statistics-card-kpi-1,
+.partner-dashboard-statistics-card-kpi-2,
+.partner-dashboard-statistics-card-kpi-3,
+.partner-dashboard-statistics-card-kpi-4 {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 15px;
+
+    min-width: 0;
+    background-color: #FFFFFF;
+    border: 1px solid rgba(9, 9, 9, 0.16);
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.partner-dashboard-statistics-card-kpi-4 {
+    background-color: #DBE8EB;
+}
+
+.partner-dashboard-statistics-card-count,
+.partner-dashboard-statistics-card-count-kpi-4 {
+    color: #090909;
+    font-family: Inter, sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin: 0 0 5px 0;
+}
+
+.partner-dashboard-statistics-card-count-kpi-4 {
+    color: #F53814;
+}
+
+.partner-dashboard-statistics-card-description,
+.partner-dashboard-statistics-card-description-kpi-4 {
+    color: #737370;
+    font-family: "Roboto Mono", monospace;
+    font-size: 12px;
+    font-weight: normal;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.partner-dashboard-statistics-card-percentage-change {
+    color: #1F8F61;
+    font-family: "Roboto Mono", monospace;
+    font-size: 12px;
+    font-weight: 300;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.partner-dashboard-statistics-card-kpi-3
+.partner-dashboard-statistics-card-percentage-change {
+    color: #737370;
+}
+
+.partner-dashboard-statistics-card-priority {
+    color: #F53814;
+    font-family: "Roboto Mono", monospace;
+    font-size: 12px;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+
+
+
+.partner-dashboard-revenue-actions-container {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    gap: 20px;
+}
+
+
+
+.partner-dashboard-revenue {
+    display: flex;
+    flex: 2;
+    flex-direction: column;
+    gap: 20px;
+
+    min-width: 0;
+    padding: 20px;
+    background-color: #FFFFFF;
+    border: 1px solid rgba(9, 9, 9, 0.16);
+    box-sizing: border-box;
+}
+
+.partner-dashboard-revenue-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.partner-dashboard-revenue-title {
+    color: #090909;
+    font-family: Inter, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.partner-dashboard-revenue-total {
+    color: #F53814;
+    font-family: "Roboto Mono", monospace;
+    font-size: 12px;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+
+
+
+.partner-dashboard-revenue-chart {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 250px;
+}
+
+.partner-dashboard-revenue-chart-grid {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+    padding: 20px 0;
+}
+
+.partner-dashboard-revenue-chart-line {
+    width: 100%;
+    border-top: 1px solid rgba(9, 9, 9, 0.08);
+}
+
+.partner-dashboard-revenue-chart-days {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    color: #737370;
+    font-family: "Roboto Mono", monospace;
+    font-size: 10px;
+    font-weight: 400;
+    text-transform: uppercase;
+
+    padding-top: 15px;
+}
+
+
+
+
+.partner-dashboard-actions {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+
+    min-width: 0;
+    background-color: #090909;
+    box-sizing: border-box;
+}
+
+.partner-dashboard-actions-title {
+    color: #FFFFFF;
+    font-family: Inter, sans-serif;
+    text-align: left;
+    font-size: 16px;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin: 0;
+    padding: 20px;
+}
+
+.partner-dashboard-actions-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0 20px 20px;
+}
+
+.partner-dashboard-actions-row {
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    color: #FFFFFF;
+    background-color: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 14px;
+    font-weight: normal;
+    text-align: left;
+    text-transform: uppercase;
+
+    margin: 0;
+    padding: 15px 20px;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.partner-dashboard-actions-row:first-child {
+    background-color: #FFFFFF;
+    color: #090909;
+}
+
+.partner-dashboard-actions-row:hover {
+    background-color: #F53814;
+    color: #FFFFFF;
+    border-color: #F53814;
+}
+
+
+
+.partner-dashboard-integration {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    margin: 0 20px;
+    padding: 20px;
+
+    background-color: #171717;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    box-sizing: border-box;
+}
+
+.partner-dashboard-integration-status {
+    color: #1F8F61;
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.partner-dashboard-integration-sync {
+    color: #737370;
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.partner-dashboard-actions-alert {
+    background-color: #F53814;
+    color: #FFFFFF;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    font-weight: 400;
+    text-transform: uppercase;
+
+    margin: auto 20px 20px;
+    padding: 15px 20px;
+    box-sizing: border-box;
+}
+
+
+
+.partner-dashboard-orders {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    width: 100%;
+    min-height: 350px;
+    padding: 20px;
+
+    background-color: #FFFFFF;
+    border: 1px solid rgba(9, 9, 9, 0.16);
+    box-sizing: border-box;
+}
+
+.partner-dashboard-orders-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.partner-dashboard-orders-title {
+    color: #090909;
+    font-family: Inter, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.partner-dashboard-orders-view-all {
+    background-color: transparent;
+    color: #F53814;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    font-weight: 400;
+    text-transform: uppercase;
+
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.partner-dashboard-orders-view-all:hover {
+    text-decoration: underline;
+}
+
+
+
+
+.partner-dashboard-orders-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.partner-dashboard-orders-table {
+    width: 100%;
+    border-collapse: collapse;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    font-weight: 400;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+.partner-dashboard-orders-table th {
+    color: #737370;
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    font-weight: 400;
+    text-align: left;
+
+    padding: 15px 10px;
+    border-bottom: 1px solid rgba(9, 9, 9, 0.16);
+}
+
+.partner-dashboard-orders-table td {
+    color: #090909;
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    font-weight: 400;
+
+    padding: 20px 10px;
+    border-bottom: 1px solid rgba(9, 9, 9, 0.10);
+}
+
+.partner-dashboard-orders-table td:first-child {
+    font-weight: 600;
+}
+
+.partner-dashboard-orders-table tbody tr:hover {
+    background-color: #F4F4F1;
+}
+
+.partner-dashboard-orders-table .partner-dashboard-order-paid {
+    color: #1F8F61;
+}
+
+.partner-dashboard-orders-table .partner-dashboard-order-return {
+    color: #F53814;
+}
+

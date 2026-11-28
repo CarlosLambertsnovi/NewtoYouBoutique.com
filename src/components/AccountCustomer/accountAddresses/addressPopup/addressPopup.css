@@ -1,0 +1,39 @@
+
+
+.address-popup-container {
+    position: fixed;
+    z-index: 5;
+
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 600px;
+    padding: 40px;
+
+    background-color: #fff;
+    color: #000;
+}
+
+.address-popup-close-button {
+    margin: 0 0 20px auto;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.address-popup-item{
+    margin: 0 0 20px 0;
+
+    color: #737370;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 13px;
+    font-weight: 200;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+
+    border: #0E0E0E 1px solid;
+}

@@ -3,7 +3,7 @@ import "./customerLoginPage.css";
 import "../../styles/forms.css";
 
 import { useContext, useState } from "react";
-import { UserContext } from "../../userContext.jsx";
+import { UserContext } from "../../context/userContext.jsx";
 import { useNavigate } from "react-router-dom";
 import { NoviAuthenticator } from "../../connections/noviAuthenticator.js";
 

@@ -1,0 +1,79 @@
+.new-message-container {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.new-message-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.new-message-title {
+    color: #090909;
+    font-family: Inter, sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    margin: 0;
+}
+
+.new-message-description {
+    color: #737370;
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    margin: 10px 0;
+}
+
+.new-message-close-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.new-message-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.new-message-field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.new-message-field label {
+    color: #737370;
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.new-message-field select,
+.new-message-field textarea {
+    width: 100%;
+    padding: 15px;
+
+    color: #090909;
+    background-color: #FFFFFF;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 13px;
+
+    border: 1px solid rgba(9, 9, 9, 0.16);
+    box-sizing: border-box;
+}
+
+.new-message-field textarea {
+    min-height: 180px;
+    resize: vertical;
+}
+
+.new-message-field select:focus,
+.new-message-field textarea:focus {
+    outline: 1px solid #090909;
+}

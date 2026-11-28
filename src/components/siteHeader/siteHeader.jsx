@@ -9,8 +9,8 @@ import {
 } from "lucide-react";
 
 import { useContext } from "react";
-import { UserContext } from "../../userContext.jsx";
-import { useCart } from "../../cartContext.jsx";
+import { UserContext } from "../../context/userContext.jsx";
+import { useCart } from "../../context/cartContext.jsx";
 import { Link } from "react-router-dom";
 
 import NavigationMenu from "../navigationMenu/navigationMenu.jsx";
