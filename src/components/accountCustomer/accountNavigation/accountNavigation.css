@@ -6,21 +6,19 @@ html {
     padding: 0;
 }
 
-
-.account-container {
+.account-customer-container {
     position: relative;
     z-index: 3;
 
     display: flex;
     flex-direction: row;
 
-
-
     background-color: #F5F5F5;
 }
 
 
-.account-navigation {
+
+.account-customer-navigation {
     position: relative;
     z-index: 3;
 
@@ -29,7 +27,6 @@ html {
     align-self: stretch;
 
     width: 260px;
-
     padding: 20px;
 
     background-color: #0E0E0E;
@@ -37,7 +34,7 @@ html {
 }
 
 
-.account-club-mark {
+.account-customer-club-mark {
     margin: 0 0 12px 0;
 
     color: #FFFFFF;
@@ -47,7 +44,8 @@ html {
     font-weight: 300;
 }
 
-.account-user-name {
+
+.account-customer-user-name {
     margin: 0 0 40px 0;
 
     color: #B3B3B3;
@@ -55,16 +53,15 @@ html {
     font-family: "Roboto Mono", monospace;
     font-size: 15px;
     font-weight: 300;
+    text-transform: uppercase;
 }
 
 
-.account-navigation > button:not(.button-log-out) {
+
+
+.account-customer-navigation > a {
     width: 100%;
-
     padding: 12px 0;
-
-    background: transparent;
-    border: none;
 
     color: #B8B8B8;
 
@@ -73,15 +70,24 @@ html {
     font-weight: 400;
     text-align: left;
     text-transform: uppercase;
+    text-decoration: none;
 
     cursor: pointer;
 }
 
-.account-navigation > button:not(.button-log-out):hover {
+
+.account-customer-navigation > a:hover {
     color: #FFFFFF;
 }
 
-.button-log-out {
+
+
+.account-customer-navigation > a.active {
+    color: #FFFFFF;
+}
+
+
+.account-customer-log-out {
     margin-top: auto;
     padding: 12px 20px;
 
@@ -98,17 +104,10 @@ html {
     cursor: pointer;
 }
 
-.button-log-out:hover {
+
+.account-customer-log-out:hover {
     background-color: rgba(255, 255, 255, 0.05);
 }
 
 
-.account-content {
-    position: relative;
-
-
-    flex: 1;
-
-    padding: 0 60px 0 60px;
-}
 
