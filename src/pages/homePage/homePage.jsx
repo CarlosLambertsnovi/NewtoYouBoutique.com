@@ -1,4 +1,5 @@
-import "./HomePage.css"
+import "./homePage.css"
+import { Link } from "react-router-dom";
 import HomePageHeroVideo from "../../assets/HomePageHeroVideo.mp4";
 
 
@@ -43,7 +44,7 @@ function HomePage() {
                         <div className="club-process-step">
                             <p className="club-process-step-number">01</p>
                             <p className="club-process-step-title">SCHRIJF JE IN</p>
-                            <p className="club-process-step-description">Kies een item dat naar verwachting retour komt en reserveer jouw <br /> positie.</p>
+                            <p className="club-process-step-description">Kies een item dat naar verwachting retour komt en reserveer jouw positie.</p>
                         </div>
 
                         <div className="club-process-step">
@@ -78,7 +79,9 @@ function HomePage() {
                                 <li><span className="membership-usp-square"></span>PERSOONLIJKE INSCHRIJVINGEN</li>
                                 <li><span className="membership-usp-square"></span>INZICHT IN JOUW BESPARING</li>
                             </ul>
-                            <button className="button-member">WORD GRATIS LID VAN DE CLUB  →</button>
+                            <Link className="button-member" to="/register">
+                                WORD GRATIS LID VAN DE CLUB →
+                            </Link>
                             <p>BINNEN ÉÉN MINUUT AANGEMELD</p>
                         </div>
 
