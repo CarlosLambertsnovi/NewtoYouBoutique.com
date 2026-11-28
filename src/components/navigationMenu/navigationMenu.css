@@ -1,18 +1,13 @@
-body,
-html {
-    margin: 0;
-    padding: 0;
-}
 
 .navigation-menu {
     position: fixed;
-    top: 160px;
+    top: 135px;
     left: 0;
 
     width: 100%;
-    height: fit-content;
+    height: 100vh;
 
-    padding: 0 80px;
+    padding: 0 0 0 80px;
     box-sizing: border-box;
 
     color: white;
@@ -133,4 +128,25 @@ html {
     flex-direction: row;
     flex: 1;
     min-width: 0;
+}
+
+.navigation-menu-categories li > a,
+.navigation-menu .editorial-cta {
+    color: inherit;
+    text-decoration: none;
+}
+
+.navigation-menu-categories li > a:hover,
+.navigation-menu-categories li > a:focus-visible {
+    color: white;
+    text-decoration-line: underline;
+    text-decoration-color: #f53814;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+}
+
+.navigation-menu-categories li > a:focus-visible,
+.navigation-menu .editorial-cta:focus-visible {
+    outline: 2px solid #f53814;
+    outline-offset: 4px;
 }

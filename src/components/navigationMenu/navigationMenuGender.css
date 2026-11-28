@@ -79,29 +79,56 @@ body, html {
 }
 
 .menu-editorial-panel{
-    display: flex;
-    flex-direction: column;
-
+    position: relative;
     height: 706px;
     width: 1000px;
-    background-color:#060606;
+    background-color: #060606;
+    overflow: hidden;
 
 }
 
 .category-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+
     width: 100%;
-    height: 410px;
+    height: 100%;
+
     object-fit: cover;
+    object-position: center;
     display: block;
 }
 
-.menu-editorial-panel-container{
+.menu-editorial-panel-container {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    margin-top: 40px;
     gap: 20px;
 
+    width: 100%;
+    padding: 40px;
+    box-sizing: border-box;
+
+    z-index: 2;
+}
+
+.menu-editorial-panel::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+            to bottom,
+            transparent 30%,
+            rgba(0, 0, 0, 0.9) 100%
+    );
+
+    z-index: 1;
+    pointer-events: none;
 }
 
 .editorial-eyebrow {

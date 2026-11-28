@@ -1,24 +1,29 @@
-import "./NavigationMenu.css";
-import NavigationMenuFemale from "./NavigationMenuFemale.jsx";
-import NavigationMenuMale from "./NavigationMenuMale.jsx";
-import NavigationMenuKids from "./NavigationMenuKids.jsx";
+import "./navigationMenu.css";
 import { useState } from "react";
-import { X } from "lucide-react";
 
-function NavigationMenu() {
+import NavigationMenuFemale from "./navigationMenuFemale.jsx";
+import NavigationMenuMale from "./navigationMenuMale.jsx";
+import NavigationMenuKids from "./navigationMenuKids.jsx";
+
+function NavigationMenu({ onClose }) {
     const [selectedMenu, setSelectedMenu] = useState("dames");
+
+    function handleCategoryClick(event) {
+        const categoryLink = event.target.closest('a[href^="/products/"]');
+
+        if (categoryLink) {
+            onClose();
+        }
+    }
 
     function renderNavigationMenu() {
         switch (selectedMenu) {
             case "dames":
                 return <NavigationMenuFemale />;
-
             case "heren":
                 return <NavigationMenuMale />;
-
             case "kids":
                 return <NavigationMenuKids />;
-
             default:
                 return null;
         }
@@ -26,20 +31,18 @@ function NavigationMenu() {
 
     return (
         <div className="navigation-menu">
-
             <div className="navigation-menu-row">
-
                 <div className="navigation-menu_gender">
                     <nav>
-                        <button onClick={() => setSelectedMenu("dames")}>
+                        <button type="button" onClick={() => setSelectedMenu("dames")}>
                             Dames
                         </button>
 
-                        <button onClick={() => setSelectedMenu("heren")}>
+                        <button type="button" onClick={() => setSelectedMenu("heren")}>
                             Heren
                         </button>
 
-                        <button onClick={() => setSelectedMenu("kids")}>
+                        <button type="button" onClick={() => setSelectedMenu("kids")}>
                             Kids
                         </button>
                     </nav>
@@ -56,12 +59,10 @@ function NavigationMenu() {
                     </div>
                 </div>
 
-                <div className="navigation-menu-content">
+                <div className="navigation-menu-content" onClick={handleCategoryClick}>
                     {renderNavigationMenu()}
                 </div>
-
             </div>
-
         </div>
     );
 }
