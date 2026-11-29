@@ -1,0 +1,16 @@
+
+
+.customer-portal-container{
+    display: flex;
+    flex-direction: row;
+    min-height: 1500px;
+}
+
+
+.account-customer-content {
+    position: relative;
+    flex: 1;
+    z-index: 3;
+    padding: 0 60px;
+    background-color: #FFFFFF;
+}

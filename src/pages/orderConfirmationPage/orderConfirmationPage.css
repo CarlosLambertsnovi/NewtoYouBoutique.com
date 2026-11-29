@@ -1,0 +1,377 @@
+.order-confirmation-page{
+    position: relative;
+    z-index: 3;
+
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    margin:60px;
+
+    background-color: #F5F5F5;
+}
+
+.order-confirmation-hero {
+    padding: 60px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0E0E0E;
+
+}
+
+.order-confirmation-hero-column-left {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.order-confirmation-hero-icon {
+    margin: 0 0 20px 0;
+
+    color: #F5591F;
+
+    font-family: Inter, sans-serif;
+    font-size: 56px;
+    font-weight: 400;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+
+}
+
+.order-confirmation-hero-title {
+    margin: 0 0 20px 0;
+
+    color: #FFFFFF;
+
+    font-family: Inter, sans-serif;
+    font-size: 42px;
+    font-weight: 400;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+
+}
+
+.order-confirmation-hero-description-left {
+    margin: 0 0 20px 0;
+
+    color: #B8B8B8;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 16px;
+    font-weight: 200;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+
+}
+
+.order-confirmation-hero-column-right {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.order-confirmation-hero-order-number-label {
+    margin: 0 0 20px 0;
+
+    color: #9E9E9E;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 13px;
+    font-weight: 200;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+
+}
+
+.order-confirmation-hero-order-number-value {
+    margin: 0 0 20px 0;
+
+    color: #FFFFFF;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 36px;
+    font-weight: normal;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+
+}
+
+.order-confirmation-hero-order-number-divider {
+    border: none;
+    background-color: #F5591F;
+    width: 100%;
+    height: 5px;
+}
+
+.order-confirmation-hero-total-price {
+    margin: 0 0 20px 0;
+
+    color: #FFFFFF;
+
+    font-family: inter, sans-serif;
+    font-size: 30px;
+    font-weight: normal;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+
+}
+
+.order-confirmation-hero-description-right {
+    margin: 0 0 20px 0;
+
+    color: #A6A6A6;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 14px;
+    font-weight: lighter;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+}
+
+.order-confirmation-steps {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+
+}
+
+.order-confirmation-step-first {
+    display: flex;
+    flex-direction: column;
+
+    background-color: #0E0E0E;
+    border: 1px solid rgb(14,14,14,0.22);
+    width: 100%;
+    padding: 10px 0 0 20px;
+
+}
+
+.order-confirmation-step-first-number {
+    margin: 0 0 20px 0;
+
+    color: #F5591F;
+
+    font-family: inter, sans-serif;
+    font-size: 32px;
+    font-weight: 400;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+}
+
+.order-confirmation-step-first-title {
+    margin: 0 0 20px 0;
+
+    color: #FFFFFF;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 16px;
+    font-weight: 300;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+}
+
+.order-confirmation-step-first-description {
+    margin: 0 0 20px 0;
+
+    color: #ADADAD;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 13px;
+    font-weight: lighter;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+}
+
+
+.order-confirmation-step-first-dot-row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+
+.order-confirmation-step-first-dot {
+    margin: 0 0 20px 0;
+    width: 20px;
+    height: 20px;
+
+    border: 1px solid #0E0E0E;
+    background-color: #F5591F;
+    border-radius: 50%;
+}
+
+
+
+.order-confirmation-step {
+    display: flex;
+    flex-direction: column;
+
+    background-color: #FFFFFF;
+    border: 1px solid rgb(14,14,14,0.22);
+    width: 100%;
+    padding: 10px 0 0 20px;
+
+}
+
+.order-confirmation-step-number {
+    margin: 0 0 20px 0;
+
+    color: #A6A6A6;
+
+    font-family: inter, sans-serif;
+    font-size: 32px;
+    font-weight: 400;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+
+}
+
+.order-confirmation-step-dot-row{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+
+.order-confirmation-step-title {
+    margin: 0 0 20px 0;
+
+    color: #0E0E0E;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 16px;
+    font-weight: 300;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+
+}
+
+.order-confirmation-step-dot{
+    margin: 0 0 20px 0;
+    width: 20px;
+    height: 20px;
+
+    border: 1px solid #0E0E0E;
+    background-color: #F9F9F7;
+    border-radius: 50%;
+}
+
+.order-confirmation-step-description {
+    margin: 0 0 20px 0;
+
+    color: #737370;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 13px;
+    font-weight: lighter;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+
+}
+
+.order-confirmation-overview{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.order-confirmation-overview-left{
+    flex: 1;
+    background-color: #FFFFFF;
+    padding: 40px;
+}
+
+.order-confirmation-overview-title{
+    margin: 0 0 20px 0;
+
+    color: #737370;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 13px;
+    font-weight: lighter;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+
+}
+
+.order-confirmation-overview-adres{
+    margin: 0 0 20px 0;
+
+    color: #0E0E0E;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 13px;
+    font-weight: 300;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+
+}
+
+.order-confirmation-overview-right{
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+
+
+
+
+    background-color: #FFFFFF;
+
+
+}
+
+.order-confirmation-overview-button-black{
+    flex: 1;
+    margin: 0 0 20px 0;
+    padding: 20px;
+
+    color: #FFFFFF;
+    background-color:#0E0E0E;
+    border: 1px solid #0E0E0E;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 13px;
+    font-weight: 300;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+
+
+}
+
+.order-confirmation-overview-button-white{
+    flex: 1;
+    margin: 0 0 20px 0;
+    padding: 20px;
+
+    color: #0E0E0E;
+    background-color:#FFFFFF;
+    border: 1px solid rgb(14,14,14,0.50);
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 13px;
+    font-weight: 300;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+
+}

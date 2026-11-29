@@ -1,0 +1,224 @@
+.check-out-page{
+    position: relative;
+    z-index: 3;
+
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    margin:60px;
+
+    background-color: #F5F5F5;
+}
+
+.check-out-page-content{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.check-out-page-form{
+    flex:2;
+    padding:40px;
+}
+
+.form-input-aankoop-verplichting{
+    margin: 20px 0 0 0;
+
+    color: #737370;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 14px;
+    font-weight: lighter;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+}
+
+.check-out-page-order-overview {
+    flex:1;
+    background-color: #FFFFFF;
+    border: 1px solid rgb(14,14,14,0.35);
+    padding:40px;
+}
+
+.check-out-summary-title {
+    margin: 0 0 20px 0;
+
+    color: #0E0E0E;
+
+    font-family: Inter, sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+}
+
+.check-out-summary-count-items {
+    margin: 0 0 20px 0;
+
+    color: #737370;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 14px;
+    font-weight: lighter;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+}
+
+.check-out-summary-row {
+    display: flex;
+    margin:20px 0;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #E8F0F2;
+    border: 1px solid rgb(14,14,14,0.08);
+    padding:20px;
+}
+
+.check-out-summary-column{
+    display: flex;
+    flex-direction: column;
+}
+
+.check-out-summary-subtitle {
+    margin: 0 0 20px 0;
+
+    color: #0E0E0E;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 16px;
+    font-weight: 300;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+}
+
+.check-out-summary-size {
+    margin: 0 0 20px 0;
+
+    color: #737370;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 14px;
+    font-weight: 300;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+
+}
+
+.check-out-summary-price {
+    margin: 0 0 20px 0;
+
+    color: #0E0E0E;
+
+    font-family: Inter, sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+
+}
+
+.check-out-total-row{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.check-out-total-subtitle{
+    margin: 0 0 20px 0;
+
+    color: #0E0E0E;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 17px;
+    font-weight: 200;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+
+}
+
+.check-out-summary-variable-small{
+    margin: 0 0 20px 0;
+
+    color: #0E0E0E;
+
+    font-family: inter, sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+}
+
+.check-out-summary-divider{
+    margin: 0 0 20px 0;
+    color: rgb(14,14,14,0.3);
+    width: 100%;
+    height: 0.5px;
+}
+
+.check-out-summary-subtitle-total{
+    margin: 0 0 20px 0;
+
+    color: #0E0E0E;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 17px;
+    font-weight: 400;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+}
+
+.check-out-summary-variable-big-total{
+    margin: 0 0 20px 0;
+
+    color: #0E0E0E;
+
+    font-family: Inter, sans-serif;
+    font-size: 34px;
+    font-weight: 400;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+}
+
+.check-out-page-order-overview-button{
+    width: 100%;
+    margin: 0 0 20px 0;
+    padding:20px;
+
+    color: #FFFFFF;
+    background-color: #0E0E0E ;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 18px;
+    font-weight: 300;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+
+    cursor: pointer;
+
+}
+
+.check-out-summary-eyebrow{
+    margin: 0 0 20px 0;
+
+    color: #737370;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    font-weight: lighter;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+}

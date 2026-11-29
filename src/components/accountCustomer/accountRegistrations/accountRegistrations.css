@@ -1,0 +1,156 @@
+html,
+body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.account-customer-registrations-statistics-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+/* Kaarten */
+.account-customer-registrations-statistics,
+.account-customer-registrations-statistics-secondary,
+.account-customer-registrations-statistics-third {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    padding: 20px;
+    border: 1px solid rgba(14, 14, 14, 0.1);
+    box-shadow:
+            0 8px 24px rgba(14, 14, 14, 0.05),
+            0 2px 6px rgba(14, 14, 14, 0.04);
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.account-customer-registrations-statistics {
+    background-color: rgba(255, 255, 255, 0.92);
+}
+
+.account-customer-registrations-statistics-secondary {
+    background-color: #0e0e0e;
+}
+
+.account-customer-registrations-statistics-third {
+    background-color: #e8f0f2;
+}
+
+.account-customer-registrations-statistics:hover,
+.account-customer-registrations-statistics-secondary:hover,
+.account-customer-registrations-statistics-third:hover {
+    transform: translateY(-3px);
+    box-shadow:
+            0 14px 32px rgba(14, 14, 14, 0.08),
+            0 4px 10px rgba(14, 14, 14, 0.05);
+}
+
+/* Tellers */
+.account-customer-registrations-statistics-count,
+.account-customer-registrations-statistics-count-secondary,
+.account-customer-registrations-statistics-count-third {
+    margin: 0;
+    color: #0e0e0e;
+    font-family: Inter, sans-serif;
+    font-size: 28px;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0;
+}
+
+.account-customer-registrations-statistics-count-secondary {
+    color: #fff;
+}
+
+/* Beschrijvingen */
+.account-customer-registrations-statistics-description,
+.account-customer-registrations-statistics-description-secondary,
+.account-customer-registrations-statistics-description-third {
+    margin: 0;
+    color: #737370;
+    font-family: "Roboto Mono", monospace;
+    font-size: 13px;
+    font-weight: 100;
+    text-transform: uppercase;
+    letter-spacing: 0;
+}
+
+.account-customer-registrations-statistics-count-third,
+.account-customer-registrations-statistics-description-secondary {
+    color: #f5591f;
+}
+
+.registration-row {
+    display: grid;
+    grid-template-columns: 100px minmax(0, 1fr) 80px 120px;
+    align-items: center;
+    gap: 20px;
+    padding: 0;
+    border-bottom: 1px solid rgba(14, 14, 14, 0.1);
+}
+
+.registration-thumbnail {
+    width: 80px;
+    background-color: #f4f4f1;
+}
+
+.registration-thumbnail img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.registration-product-name {
+    margin: 0;
+    color: #0e0e0e;
+    font-family: Inter, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.registration-product-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    margin-top: 4px;
+}
+
+.registration-product-details p,
+.registration-priority p,
+.registration-expiration p {
+    margin: 0;
+}
+
+.registration-product-details,
+.registration-position,
+.registration-expiration-variable {
+    color: #737370;
+    font-family: "Roboto Mono", monospace;
+    font-size: 12px;
+}
+
+.registration-position {
+    display: inline-block;
+    margin-top: 8px;
+    color: #0e0e0e;
+}
+
+.registration-delete{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: right;
+    cursor: pointer;
+}
+.registration-delete-description{
+    color: #0e0e0e;
+    font-family: roboto mono, monospace;
+    font-size: 12px;
+    font-weight: normal;
+}

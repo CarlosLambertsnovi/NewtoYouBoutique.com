@@ -1,0 +1,131 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body,
+html {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.return-panel {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px 20px 40px;
+    margin: 20px 0 20px 0;
+    background-color: #BDCFD1;
+
+
+
+}
+
+.return-header {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.return-headline {
+    font-family: "Inter", sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+}
+
+.return-description {
+    font-family: "Roboto Mono", monospace;
+    font-size: 14px;
+    font-weight: lighter;
+    color: #6B6B69;
+
+}
+
+.return-action {
+
+}
+
+.return-button {
+    display: flex;
+    justify-content: center;
+    background-color: #000000;
+    font-family: "Roboto Mono", monospace;
+    font-size: 12px;
+    font-weight: 400;
+    color: white;
+    padding: 20px 70px 20px 50px;
+    border: rgb(255, 255, 255, 0.5) solid 1px;
+
+}
+
+.account-returns {
+    position: relative;
+    z-index: 3;
+    margin-top: 40px;
+}
+
+
+.return-row{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    padding: 20px 40px 20px 40px;
+    margin: 20px 0 20px 0;
+    background-color: #ffffff;
+}
+
+.return-row:hover{
+    transform: translateY(-2px);
+
+    box-shadow:
+            0 18px 38px rgba(14, 14, 14, 0.10),
+            0 5px 12px rgba(14, 14, 14, 0.05);
+}
+
+.return-row-title{
+    font-family: "Roboto Mono", monospace;
+    font-size: 18px;
+    font-weight: 100;
+    color: #0E0E0E;
+}
+
+.return-row-subtitle{
+    font-family: "Roboto Mono", monospace;
+    font-size: 13px;
+    font-weight: 100;
+    color: #737370;
+}
+
+.return-process{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.return-process-column{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.return-process-column p {
+    font-family: "Roboto Mono", monospace;
+    font-size: 13px;
+    font-weight: 100;
+    color: #0E0E0E;
+    text-transform: uppercase;
+    text-align: center;
+}

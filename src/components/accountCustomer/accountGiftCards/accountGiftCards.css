@@ -1,0 +1,116 @@
+.giftcard-hero{
+    width: 100%;
+    height: 100%;
+    background-color: #0E0E0E;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.giftcard-column-left,
+.giftcard-column-right {
+    display: flex;
+    flex-direction: column;
+    color:white;
+}
+
+.giftcard-hero-subtitle-left{
+    color: #ADADAD;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 13px;
+    font-weight: 100;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+}
+
+.giftcard-hero-amount{
+    color: #FFFFFF;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 24px;
+    font-weight: 400;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+
+}
+.giftcard-hero-expiration-date{
+    color: #F5591F;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 13px;
+    font-weight: normal;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+}
+
+.giftcard-column-right{
+    margin-right: 60px;
+
+}
+
+.giftcard-hero-subtitle-right{
+    color: #FFFFFF;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 13px;
+    font-weight: 100;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+}
+
+.giftcard-wallet-id{
+    color: #F5591F;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 28px;
+    font-weight: 400;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+
+}
+
+.giftcard-form-container{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+
+}
+
+
+.giftcard-input{
+    display: flex;
+    width: 60%;
+    padding: 20px;
+    margin: 0;
+    background-color: #FFFFFF;
+    border: 1px solid #0E0E0E;
+    color: #0E0E0E;
+
+    font-family: inter, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+}
+
+.giftcard-button{
+    width: 40%;
+    background-color: #F5591F;
+    color: #FFFFFF;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 14px;
+    font-weight: 100;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+    cursor: pointer;
+}

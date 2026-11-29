@@ -1,0 +1,37 @@
+
+.check-out-progress-list{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding:20px;
+
+    background-color: #0E0E0E ;
+    border: 1px solid #0E0E0E;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 14px;
+    font-weight: 300;
+
+    text-transform: uppercase;
+    letter-spacing: 0;
+
+}
+
+.check-out-progress-divider-stroke{
+    color: rgb(255,255,255,0.25);
+    width: 10%;
+    height:1px;
+
+}
+
+
+.check-out-progress-item {
+    color: #FFFFFF;
+    list-style: none;
+}
+
+.check-out-progress-item.active {
+    color: #FF4500;
+
+}

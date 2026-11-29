@@ -1,0 +1,364 @@
+
+
+
+.partner-catalog-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.partner-catalog-header-column {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.partner-catalog-title {
+    color: #090909;
+    font-family: Inter, sans-serif;
+    font-size: 22px;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.partner-catalog-import-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-width: 260px;
+    height: 42px;
+    padding: 10px 30px;
+
+    background-color: #F53814;
+    color: #FFFFFF;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+
+    border: none;
+    cursor: pointer;
+    box-sizing: border-box;
+    transition: background-color 0.2s ease;
+}
+
+.partner-catalog-import-button:hover {
+    background-color: #D92E10;
+}
+
+
+
+
+.partner-catalog-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    width: 100%;
+    padding-bottom: 40px;
+    box-sizing: border-box;
+}
+
+
+
+
+.partner-catalog-statistics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.partner-catalog-statistic-card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    min-height: 100px;
+    padding: 20px;
+
+    background-color: #FFFFFF;
+    border: 1px solid rgba(9, 9, 9, 0.16);
+    box-sizing: border-box;
+}
+
+.partner-catalog-statistic-return {
+    background-color: #DBE8EB;
+}
+
+.partner-catalog-statistic-value {
+    color: #090909;
+    font-family: Inter, sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.partner-catalog-statistic-label {
+    color: #737370;
+    font-family: "Roboto Mono", monospace;
+    font-size: 10px;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+
+
+
+.partner-catalog-filters {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 20px;
+
+    width: 100%;
+    padding: 20px;
+
+    background-color: #FFFFFF;
+    border: 1px solid rgba(9, 9, 9, 0.16);
+    box-sizing: border-box;
+}
+
+.partner-catalog-filter-field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    flex: 1;
+    min-width: 0;
+}
+
+.partner-catalog-filter-field label {
+    color: #737370;
+    font-family: "Roboto Mono", monospace;
+    font-size: 10px;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.partner-catalog-filter-field input,
+.partner-catalog-filter-field select {
+    width: 100%;
+    height: 42px;
+    padding: 10px 15px;
+
+    background-color: #FFFFFF;
+    color: #090909;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    font-weight: 400;
+    text-transform: uppercase;
+
+    border: 1px solid rgba(9, 9, 9, 0.16);
+    border-radius: 0;
+    box-sizing: border-box;
+}
+
+.partner-catalog-filter-field input::placeholder {
+    color: #737370;
+    opacity: 1;
+}
+
+.partner-catalog-filter-field input:focus,
+.partner-catalog-filter-field select:focus {
+    outline: 1px solid #090909;
+    outline-offset: 0;
+}
+
+.partner-catalog-new-product-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex: 0 0 210px;
+    height: 42px;
+    padding: 10px 20px;
+
+    background-color: #090909;
+    color: #FFFFFF;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+
+    border: none;
+    cursor: pointer;
+    box-sizing: border-box;
+    transition: background-color 0.2s ease;
+}
+
+.partner-catalog-new-product-button:hover {
+    background-color: #F53814;
+}
+
+
+
+
+.partner-catalog-overview {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    min-height: 600px;
+    padding: 20px;
+
+    background-color: #FFFFFF;
+    border: 1px solid rgba(9, 9, 9, 0.16);
+    box-sizing: border-box;
+}
+
+.partner-catalog-overview-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+.partner-catalog-overview-title {
+    color: #090909;
+    font-family: Inter, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.partner-catalog-bulk-actions {
+    background-color: transparent;
+    color: #737370;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 10px;
+    font-weight: 400;
+    text-transform: uppercase;
+
+    border: none;
+    cursor: pointer;
+}
+
+
+
+
+.partner-catalog-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.partner-catalog-table {
+    width: 100%;
+    border-collapse: collapse;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    font-weight: 400;
+    text-transform: uppercase;
+    text-align: left;
+}
+
+.partner-catalog-table thead {
+    background-color: #090909;
+    color: #FFFFFF;
+}
+
+.partner-catalog-table th {
+    padding: 16px 15px;
+
+    color: #FFFFFF;
+    font-family: "Roboto Mono", monospace;
+    font-size: 10px;
+    font-weight: 400;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.partner-catalog-table td {
+    padding: 22px 15px;
+
+    color: #090909;
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    font-weight: 400;
+
+    border-bottom: 1px solid rgba(9, 9, 9, 0.12);
+}
+
+.partner-catalog-table tbody tr:nth-child(even) {
+    background-color: #FAFAF9;
+}
+
+.partner-catalog-table tbody tr:hover {
+    background-color: #F5F5F5;
+}
+
+
+
+.partner-catalog-details-button {
+    color: #F53814;
+    background-color: transparent;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.partner-catalog-details-button:hover {
+    text-decoration: underline;
+}
+
+
+
+
+.partner-catalog-pagination {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+    margin-top: auto;
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+
+.partner-catalog-pagination button {
+    background-color: transparent;
+    color: #090909;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+}
+
+.partner-catalog-pagination button:hover {
+    color: #F53814;
+}
+
+.partner-catalog-pagination span {
+    color: #737370;
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+}
+

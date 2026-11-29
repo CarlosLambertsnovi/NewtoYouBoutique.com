@@ -1,0 +1,347 @@
+.partner-messages-container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.inbox-container {
+    background-color: #FFFFFF;
+    flex: 1;
+    min-height: 100vh;
+    height: auto;
+    padding: 40px;
+    margin-bottom: 40px;
+    border: rgb(9, 9, 9, 0.16) 1px solid;
+    box-sizing: border-box;
+}
+
+.inbox-container-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.inbox-subtitle {
+    color: #090909;
+    font-family: Inter, sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.inbox-unread-label {
+    background-color: #F53814;
+    color: #FFFFFF;
+    font-family: roboto mono, monospace;
+    font-size: 13px;
+    font-weight: normal;
+    text-transform: uppercase;
+    margin: 0;
+    padding: 10px 40px;
+    border: 0.5px solid #000000;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+.inbox-input {
+    margin: 20px 0;
+    padding: 10px;
+    width: 100%;
+
+    color: #737370;
+    font-family: roboto mono, monospace;
+    font-size: 12px;
+    font-weight: normal;
+    text-transform: uppercase;
+    border: rgb(9, 9, 9, 0.16) 1px solid;
+    box-sizing: border-box;
+}
+
+.inbox-message-item-container {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    border: rgb(9, 9, 9, 0.14) 1px solid;
+    box-sizing: border-box;
+    padding: 10px;
+    gap: 20px;
+}
+
+.inbox-message-item-initials {
+    height: fit-content;
+    background-color: #F53814;
+    color: #FFFFFF;
+    font-family: roboto mono, monospace;
+    font-size: 13px;
+    font-weight: normal;
+    text-transform: uppercase;
+    margin: 0;
+    padding: 10px 20px;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+.inbox-message-item-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    flex: 1;
+}
+
+.inbox-message-item-name {
+    color: #090909;
+    font-family: roboto mono, monospace;
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.inbox-message-item-details {
+    color: #090909;
+    font-family: roboto mono, monospace;
+    font-size: 13px;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.inbox-message-item-subject {
+    color: #737370;
+    font-family: roboto mono, monospace;
+    font-size: 13px;
+    font-weight: 400;
+    text-transform: initial;
+    margin: 0;
+}
+
+.inbox-message-item-status {
+    background-color: #F53814;
+    color: #FFFFFF;
+    font-family: "Roboto Mono", monospace;
+    font-size: 13px;
+    font-weight: normal;
+
+    margin: 0;
+    padding: 5px 15px;
+    border-radius: 20px;
+    width: fit-content;
+}
+
+.inbox-message-item-time {
+    color: #737370;
+    font-family: roboto mono, monospace;
+    font-size: 13px;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.message-container {
+    background-color: #FFFFFF;
+    flex: 2;
+    min-height: 100vh;
+    height: auto;
+    padding: 40px;
+    margin-bottom: 40px;
+    border: rgb(9, 9, 9, 0.16) 1px solid;
+    box-sizing: border-box;
+}
+
+.message-container-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.message-name {
+    color: #090909;
+    font-family: inter, sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.message-status {
+    background-color: #DBE8EB;
+    color: #090909;
+    font-family: "Roboto Mono", monospace;
+    font-size: 13px;
+    font-weight: normal;
+
+    margin: 0;
+    padding: 5px 15px;
+    border-radius: 20px;
+    width: fit-content;
+}
+
+.message-details {
+    color: #737370;
+    font-family: roboto mono, monospace;
+    font-size: 10px;
+    font-weight: normal;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.message-container-divider {
+    border: none;
+    border-top: 1px solid rgba(9, 9, 9, 0.16);
+    width: 100%;
+    margin: 20px 0;
+}
+
+.message-container-customer {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+    border: 1px solid rgba(9, 9, 9, 0.14);
+    padding: 20px 20px;
+    box-sizing: border-box;
+    width: 60%;
+}
+
+.message-container-customer-details,
+.message-container-partner-details {
+    color: #737370;
+    font-family: "Roboto Mono", monospace;
+    font-size: 12px;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.message-container-customer-message,
+.message-container-partner-message {
+    color: #090909;
+    font-family: "Roboto Mono", monospace;
+    font-size: 13px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.message-container-partner {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+    width: 60%;
+    padding: 20px;
+
+    margin-left: auto;
+    margin-top: 20px;
+
+    background-color: #E5F0F2;
+    border: 1px solid rgba(9, 9, 9, 0.14);
+    box-sizing: border-box;
+}
+
+.message-reply-container {
+    background-color: #FFFFFF;
+    width: 100%;
+    border: 1px solid rgba(9, 9, 9, 0.16);
+    box-sizing: border-box;
+    padding: 20px 30px;
+    margin-top: 30px;
+}
+
+.message-reply-form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.message-reply-label {
+    color: #737370;
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin: 0 0 20px 0;
+}
+
+.message-reply-textarea {
+    width: 100%;
+    min-height: 140px;
+    padding: 0;
+    margin: 0 0 20px 0;
+
+    color: #090909;
+    font-family: "Roboto Mono", monospace;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+
+    background-color: transparent;
+    border: none;
+    outline: none;
+    resize: vertical;
+    box-sizing: border-box;
+}
+
+.message-reply-textarea::placeholder {
+    color: #999999;
+    opacity: 1;
+}
+
+.message-reply-bottom {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    padding-top: 15px;
+    border-top: 1px solid rgba(9, 9, 9, 0.14);
+    box-sizing: border-box;
+}
+
+.message-reply-attachment {
+    color: #090909;
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.message-reply-attachment:hover {
+    color: #F53814;
+}
+
+.message-reply-file {
+    display: none;
+}
+
+.message-reply-submit {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 330px;
+    min-height: 52px;
+    padding: 15px 30px;
+
+    background-color: #F53814;
+    color: #FFFFFF;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+
+    border: none;
+    cursor: pointer;
+    box-sizing: border-box;
+    transition: background-color 0.2s ease;
+}
+
+.message-reply-submit:hover {
+    background-color: #D92E10;
+}

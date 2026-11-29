@@ -1,0 +1,380 @@
+
+
+.partner-settings {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+
+
+.partner-settings-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.partner-settings-header-column {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.partner-settings-header .account-subtitle,
+.partner-settings-header .account-description {
+    margin: 0;
+}
+
+.partner-settings-save-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-width: 250px;
+    height: 45px;
+    padding: 10px 30px;
+
+    background-color: #F53814;
+    color: #FFFFFF;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 12px;
+    font-weight: 400;
+    text-transform: uppercase;
+
+    border: none;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.partner-settings-save-button:hover {
+    background-color: #D92E10;
+}
+
+
+
+
+.partner-settings-navigation {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+
+    width: 100%;
+    padding: 10px;
+
+    background-color: #090909;
+    box-sizing: border-box;
+}
+
+.partner-settings-navigation-button {
+    flex: 1;
+    height: 40px;
+    padding: 10px 20px;
+
+    background-color: transparent;
+    color: #FFFFFF;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    font-weight: 400;
+    text-transform: uppercase;
+
+    border: none;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.partner-settings-navigation-button:hover {
+    background-color: #242424;
+}
+
+.partner-settings-navigation-active,
+.partner-settings-navigation-active:hover {
+    background-color: #F53814;
+    color: #FFFFFF;
+}
+
+
+
+
+.partner-settings-details-container {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    gap: 20px;
+}
+
+
+
+.partner-settings-company {
+    display: flex;
+    flex: 1.65;
+    flex-direction: column;
+    gap: 25px;
+
+    min-width: 0;
+    min-height: 340px;
+    padding: 25px;
+
+    background-color: #FFFFFF;
+    border: 1px solid rgba(9, 9, 9, 0.16);
+    box-sizing: border-box;
+}
+
+.partner-settings-section-header {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.partner-settings-section-title {
+    color: #090909;
+    font-family: Inter, sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.partner-settings-section-description {
+    color: #737370;
+    font-family: "Roboto Mono", monospace;
+    font-size: 10px;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.partner-settings-company-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 20px;
+    row-gap: 20px;
+}
+
+.partner-settings-form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.partner-settings-form-field label {
+    color: #737370;
+    font-family: "Roboto Mono", monospace;
+    font-size: 10px;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.partner-settings-form-field input {
+    width: 100%;
+    height: 42px;
+    padding: 10px 15px;
+
+    background-color: #FFFFFF;
+    color: #090909;
+
+    font-family: "Roboto Mono", monospace;
+    font-size: 12px;
+    font-weight: 400;
+
+    border: 1px solid rgba(9, 9, 9, 0.16);
+    border-radius: 0;
+    box-sizing: border-box;
+}
+
+.partner-settings-form-field input:focus {
+    outline: 1px solid #090909;
+    outline-offset: 0;
+}
+
+.partner-settings-form-field input[readonly] {
+    background-color: #FAFAF9;
+    color: #737370;
+}
+
+.partner-settings-company-verified {
+    color: #1F8F61;
+    font-family: "Roboto Mono", monospace;
+    font-size: 10px;
+    font-weight: 500;
+    text-transform: uppercase;
+
+    margin: auto 0 0;
+    padding-top: 15px;
+}
+
+
+
+.partner-settings-contact {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 25px;
+
+    min-width: 0;
+    padding: 25px;
+
+    background-color: #DBE8EB;
+    border: 1px solid rgba(9, 9, 9, 0.16);
+    box-sizing: border-box;
+}
+
+.partner-settings-contact-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.partner-settings-contact-full-width {
+    grid-column: 1 / -1;
+}
+
+.partner-settings-contact-description {
+    color: #737370;
+    font-family: "Roboto Mono", monospace;
+    font-size: 10px;
+    font-weight: 400;
+    text-transform: uppercase;
+    line-height: 1.6;
+
+    max-width: 350px;
+    margin: 10px 0 0;
+}
+
+
+
+
+.partner-settings-preferences {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    width: 100%;
+    padding: 25px;
+
+    background-color: #FFFFFF;
+    border: 1px solid rgba(9, 9, 9, 0.16);
+    box-sizing: border-box;
+}
+
+.partner-settings-preferences-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.partner-settings-preference-row {
+    display: grid;
+    grid-template-columns: 1fr 3fr 130px;
+    align-items: center;
+    gap: 20px;
+
+    min-height: 70px;
+    padding: 15px 0;
+
+    border-bottom: 1px solid rgba(9, 9, 9, 0.12);
+    box-sizing: border-box;
+}
+
+.partner-settings-preference-name {
+    color: #090909;
+    font-family: "Roboto Mono", monospace;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.partner-settings-preference-description {
+    color: #737370;
+    font-family: "Roboto Mono", monospace;
+    font-size: 12px;
+    font-weight: 400;
+    margin: 0;
+}
+
+
+
+
+.partner-settings-preference-switch {
+    position: relative;
+    display: block;
+
+    width: 120px;
+    height: 30px;
+    justify-self: end;
+
+    cursor: pointer;
+}
+
+.partner-settings-preference-switch input {
+    position: absolute;
+    opacity: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    cursor: pointer;
+}
+
+.partner-settings-preference-slider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: #090909;
+    border-radius: 20px;
+
+    transition: background-color 0.2s ease;
+}
+
+.partner-settings-preference-slider::after {
+    content: "UIT";
+
+    color: #FFFFFF;
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.partner-settings-preference-switch input:checked
++ .partner-settings-preference-slider {
+    background-color: #F53814;
+}
+
+.partner-settings-preference-switch input:checked
++ .partner-settings-preference-slider::after {
+    content: "AAN";
+}
+
+.partner-settings-preference-switch input:focus-visible
++ .partner-settings-preference-slider {
+    outline: 2px solid #090909;
+    outline-offset: 3px;
+}
+
+
+
+.partner-settings-preferences-note {
+    color: #737370;
+    font-family: "Roboto Mono", monospace;
+    font-size: 10px;
+    font-weight: 400;
+    text-transform: uppercase;
+
+    margin: 10px 0 0;
+}
+

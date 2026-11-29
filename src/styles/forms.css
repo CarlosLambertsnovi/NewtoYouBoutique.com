@@ -1,0 +1,184 @@
+.form,
+.form * {
+    box-sizing: border-box;
+}
+
+.form {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    padding: 40px;
+    background-color: #FFFFFF;
+    border: 1px solid #D1D1C9;
+    box-shadow: 0 18px 36px rgba(0, 0, 0, 0.08);
+}
+
+.form-eyebrow,
+.form-label,
+.form-error,
+.form-divider-text,
+.form-button {
+    font-family: "Roboto Mono", monospace;
+}
+
+.form-eyebrow {
+    margin: 0;
+    color: #F53814;
+    font-size: 10px;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.form-title {
+    margin: 0;
+    color: #0E0E0E;
+    font-family: Inter, sans-serif;
+    font-size: 34px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.form-title--small {
+    font-family: "Roboto Mono", monospace;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.form-description {
+    margin: 0;
+    color: #6E6E69;
+    font-family: Inter, sans-serif;
+    font-size: 14px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-field {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+}
+
+.form-label {
+    width: fit-content;
+    color: #0E0E0E;
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+}
+
+.form-input,
+.form-select {
+    width: 100%;
+    min-height: 47px;
+    padding: 0 15px;
+    color: #0E0E0E;
+    background-color: #FFFFFF;
+    border: 1px solid #D1D1C9;
+    border-radius: 0;
+    font-family: "Roboto Mono", monospace;
+    font-size: 11px;
+    font-weight: 400;
+}
+
+.form-input::placeholder {
+    color: #8C8C87;
+}
+
+.form-input:hover,
+.form-select:hover {
+    border-color: #8C8C87;
+}
+
+.form-input:focus,
+.form-select:focus {
+    outline: 2px solid rgba(245, 56, 20, 0.18);
+    outline-offset: 1px;
+    border-color: #F53814;
+}
+
+.form-error {
+    color: #F53814;
+    font-size: 11px;
+}
+
+.form-checkbox-field {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.form-checkbox {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    accent-color: #090909;
+}
+
+.form-checkbox-field .form-label {
+    flex: 1;
+    line-height: 1.5;
+}
+
+.form-button {
+    width: 100%;
+    padding: 15px;
+    color: #FFFFFF;
+    background-color: #090909;
+    border: 1px solid #090909;
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.form-button:hover {
+    background-color: #F53814;
+    border-color: #F53814;
+}
+
+.form-button--secondary {
+    color: #0E0E0E;
+    background-color: #FFFFFF;
+}
+
+.form-button--secondary:hover {
+    color: #FFFFFF;
+}
+
+.form-button--fit {
+    width: fit-content;
+    margin-left: auto;
+}
+
+.form-divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+}
+
+.form-divider-line {
+    flex: 1;
+    height: 1px;
+    margin: 0;
+    background-color: #D1D1C9;
+    border: 0;
+}
+
+.form-divider-text {
+    margin: 0;
+    color: #6E6E69;
+    font-size: 12px;
+    text-transform: uppercase;
+}
